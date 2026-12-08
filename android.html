@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Android | Z3RO</title><style>
+:root{--red:#e9233b;--red2:#c91630;--line:#f2cbd1;--soft:#fff7f8;--ink:#202020;--muted:#666}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:Arial,Tahoma,sans-serif}
+header{height:98px;background:#fff;border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:center;position:sticky;top:0;z-index:8}
+.logo{font-size:38px;font-weight:900;color:#171717;text-decoration:none;letter-spacing:1px}.logo span{color:var(--red)}
+.menu-btn{position:absolute;right:22px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--red);font-size:31px;cursor:pointer}
+.drawer{position:fixed;top:0;right:-300px;width:280px;height:100%;background:#fff;z-index:30;padding:22px 18px;box-shadow:-8px 0 25px #0002;transition:right .25s}.drawer.open{right:0}
+.shade{position:fixed;inset:0;background:#0006;z-index:20;display:none}.shade.show{display:block}
+.drawer h2{margin:8px 0 24px}.drawer a{display:block;text-decoration:none;color:#222;padding:14px;margin:9px 0;border:1px solid #eee;border-radius:12px;font-weight:bold}.drawer a:hover{border-color:var(--red);color:var(--red)}
+.close{float:left;border:0;background:#fff0f2;color:var(--red);font-size:25px;border-radius:9px;padding:4px 13px;cursor:pointer}
+.intro{text-align:center;padding:27px 16px 12px}.intro h1{font-size:clamp(25px,5vw,34px);margin:0 0 12px}.intro h1 span{color:var(--red)}.intro p{font-size:18px;color:#666;line-height:1.8;margin:0}
+.cards{width:min(760px,calc(100% - 34px));margin:20px auto 48px;display:grid;gap:30px}
+.card{border:1px solid var(--line);border-radius:32px;background:#fff;padding:34px 24px 30px;text-align:center;box-shadow:0 8px 28px #e9233b0c}
+.product-image{width:min(100%,430px);height:205px;margin:0 auto 28px;border:2px dashed #efb9c1;border-radius:27px;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--red);font-size:21px;font-weight:bold}
+.card h2{font-size:29px;margin:0 0 14px}.desc{font-size:18px;color:#666;line-height:1.8;margin:0 auto 22px;max-width:590px}
+.features-title{font-size:27px;color:var(--red);margin:22px 0 18px}.features{list-style:none;padding:0;margin:0 auto 24px;max-width:390px;text-align:right}
+.features li{padding:13px 8px;border-bottom:1px solid #f3e2e4;font-size:18px;color:#444}.features li:before{content:"✦";color:var(--red);margin-left:12px}
+.status{display:inline-block;border:2px solid #f1c2c9;color:var(--red);border-radius:35px;padding:10px 34px;font-size:20px;font-weight:bold;margin:10px auto 10px}
+.status.working{border-color:#b8e6ca;color:#16884b}
+.download{display:block;text-decoration:none;background:var(--red);color:white;border-radius:28px;padding:22px 12px;margin:17px auto 0;max-width:650px;font-size:21px;font-weight:bold;box-shadow:0 9px 20px #e9233b22}
+.download:hover{background:var(--red2)}
+.rights{font-size:13px;color:#aaa;margin-top:28px}
+footer{text-align:center;border-top:1px solid #eee;padding:28px 12px;color:#999}footer strong{color:var(--red)}
+.back{display:inline-block;text-decoration:none;color:var(--red);border:2px solid var(--red);border-radius:30px;padding:12px 26px;margin:5px}
+@media(max-width:480px){header{height:88px}.logo{font-size:34px}.card{padding:26px 17px}.product-image{height:175px}.card h2{font-size:25px}.features-title{font-size:24px}.download{font-size:19px;padding:20px 10px}}
+</style></head><body>
+<header><button class="menu-btn" id="openMenu">☰</button><a class="logo" href="index.html">Z3<span>RO</span></a></header>
+
+<div class="shade" id="shade"></div><aside class="drawer" id="drawer">
+<button class="close" id="closeMenu">×</button><h2>Z3<span style="color:#e9233b">RO</span></h2>
+<a href="index.html">الرئيسية</a><a href="ios.html">تطبيقات iOS</a><a href="android.html">تطبيقات Android</a><a href="pc.html">برامج PC</a><a href="https://discord.gg/z-ro" target="_blank" rel="noopener noreferrer">سيرفر Discord</a>
+<p class="rights">جميع الحقوق محفوظة © Z3RO</p></aside>
+<script>
+const drawer=document.getElementById('drawer'),shade=document.getElementById('shade');
+document.getElementById('openMenu').onclick=()=>{drawer.classList.add('open');shade.classList.add('show')};
+function closeMenu(){drawer.classList.remove('open');shade.classList.remove('show')}
+document.getElementById('closeMenu').onclick=closeMenu;shade.onclick=closeMenu;
+</script>
+<section class="intro"><h1>مرحباً بك في قسم <span>Android</span></h1><p>تطبيقات وأدوات وشروحات أجهزة Android</p></section>
+<main class="cards"><article class="card">
+<div class="product-image">ضع صورة التطبيق هنا</div>
+<h2>اسم التطبيق 1</h2>
+<p class="desc">اكتب وصف التطبيق أو البرنامج هنا.</p>
+<h3 class="features-title">مميزات التطبيق</h3>
+<ul class="features"><li>الميزة الأولى</li><li>الميزة الثانية</li><li>الميزة الثالثة</li></ul>
+<div class="status working">✓ يعمل</div>
+<a class="download" href="#" target="_blank" rel="noopener noreferrer">⬇ رابط التحميل 1</a>
+<a class="download" href="#" target="_blank" rel="noopener noreferrer">⬇ رابط التحميل 2</a>
+<div class="rights">جميع الحقوق محفوظة © Z3RO</div></article><article class="card">
+<div class="product-image">ضع صورة التطبيق هنا</div>
+<h2>اسم التطبيق 2</h2>
+<p class="desc">اكتب وصف التطبيق أو البرنامج هنا.</p>
+<h3 class="features-title">مميزات التطبيق</h3>
+<ul class="features"><li>الميزة الأولى</li><li>الميزة الثانية</li><li>الميزة الثالثة</li></ul>
+<div class="status working">✓ يعمل</div>
+<a class="download" href="#" target="_blank" rel="noopener noreferrer">⬇ رابط التحميل 1</a>
+<a class="download" href="#" target="_blank" rel="noopener noreferrer">⬇ رابط التحميل 2</a>
+<div class="rights">جميع الحقوق محفوظة © Z3RO</div></article><article class="card">
+<div class="product-image">ضع صورة التطبيق هنا</div>
+<h2>اسم التطبيق 3</h2>
+<p class="desc">اكتب وصف التطبيق أو البرنامج هنا.</p>
+<h3 class="features-title">مميزات التطبيق</h3>
+<ul class="features"><li>الميزة الأولى</li><li>الميزة الثانية</li><li>الميزة الثالثة</li></ul>
+<div class="status working">✓ يعمل</div>
+<a class="download" href="#" target="_blank" rel="noopener noreferrer">⬇ رابط التحميل 1</a>
+<a class="download" href="#" target="_blank" rel="noopener noreferrer">⬇ رابط التحميل 2</a>
+<div class="rights">جميع الحقوق محفوظة © Z3RO</div></article></main>
+<footer><a class="back" href="index.html">العودة للرئيسية</a><p>جميع الحقوق محفوظة © <strong>Z3RO</strong></p></footer></body></html>
