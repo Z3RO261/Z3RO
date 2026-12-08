@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#e32636"><title>Z3RO | Official</title>
+<style>
+:root{--r:#e32636;--bg:#09090c;--panel:#202027}*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 50% -10%,#401016,#111116 50%,#09090c);color:#fff;font-family:Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1050px,92%);margin:auto}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;padding:0 4%;background:#09090cf5;border-bottom:1px solid #ffffff20;position:sticky;top:0;z-index:20}
+.logo{font-size:30px;font-weight:900;letter-spacing:2px;direction:ltr}.logo span,h1 span{color:var(--r)}
+.menu-btn{background:#17171e;border:1px solid #e3263655;color:#ff5362;border-radius:12px;font-size:27px;width:46px;height:46px}
+.hero{text-align:center;padding:70px 0 45px}.eyebrow{color:#ff6975;letter-spacing:3px}h1{font-size:clamp(46px,10vw,76px);margin:15px 0;direction:ltr}
+.hero p{color:#c7c7ce;line-height:1.9;font-size:17px}.btn{display:inline-block;background:var(--r);padding:14px 26px;border-radius:10px;font-weight:bold}
+.section-title{text-align:center;margin:25px 0}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;padding-bottom:55px}
+.card{background:linear-gradient(145deg,#202027,#141419);border:1px solid #ffffff20;border-radius:22px;padding:32px 20px;text-align:center;min-height:245px}
+.symbol{font-size:32px;color:#ff5362;margin-bottom:14px}.card h3{font-size:21px}.card p{color:#c7c7ce;line-height:1.8}.small-btn{display:inline-block;border:1px solid #e3263688;color:#ff6975;padding:10px 20px;border-radius:30px}
+footer{text-align:center;border-top:1px solid #ffffff20;padding:25px;color:#999}
+.shade{position:fixed;inset:0;background:#0009;z-index:29;opacity:0;visibility:hidden;transition:.25s}
+.drawer{position:fixed;top:0;right:0;height:100dvh;width:min(340px,86vw);background:#0c0c10;border-left:1px solid #e3263640;z-index:30;padding:22px 18px;transform:translateX(105%);transition:.28s;overflow:auto}
+body.menu-open .shade{opacity:1;visibility:visible}body.menu-open .drawer{transform:translateX(0)}
+.drawer-head{display:flex;justify-content:space-between;align-items:center;padding:8px 4px 22px;border-bottom:1px solid #ffffff20;margin-bottom:18px}
+.drawer-title{font-size:23px;font-weight:900;direction:ltr}.drawer-title span{color:var(--r)}.close-btn{background:none;border:0;color:#fff;font-size:30px}
+.nav-link,.nav-group{width:100%;display:flex;justify-content:space-between;align-items:center;padding:17px 14px;margin:11px 0;border-radius:14px;background:#17171e;border:1px solid #e3263633;color:#fff;font-size:16px;text-align:right}
+.nav-group{cursor:pointer}.nav-label{display:flex;gap:11px;align-items:center}.nav-icon,.chevron{color:#ff5362;font-size:20px}
+.submenu{display:none;padding:0 14px 5px}.submenu.open{display:block}.submenu a{display:block;padding:12px 14px;margin:7px 0;background:#111116;border-right:2px solid var(--r);border-radius:8px;color:#ddd;font-size:14px}
+.drawer-note{text-align:center;color:#888;font-size:12px;line-height:1.8;margin-top:28px}
+@media(max-width:650px){.cards{grid-template-columns:1fr}.hero{padding-top:58px}}
+</style></head>
+<body>
+<header><a class="logo" href="#home">Z3<span>RO</span></a><button class="menu-btn" id="openMenu" aria-label="فتح القائمة">☰</button></header>
+<div class="shade" id="shade"></div>
+<aside class="drawer" id="drawer">
+<div class="drawer-head"><div class="drawer-title">Z3<span>RO</span></div><button class="close-btn" id="closeMenu" aria-label="إغلاق">×</button></div>
+<a class="nav-link" href="#home"><span class="nav-label"><span class="nav-icon">⌂</span>الصفحة الرئيسية</span></a>
+<button class="nav-group" data-sub="ios"><span class="nav-label"><span class="nav-icon">▣</span>ايفون</span><span class="chevron">⌄</span></button><div class="submenu" id="ios"><a href="#ios-card">تطبيقات iOS</a><a href="#ios-card">شروحات الآيفون</a></div>
+<button class="nav-group" data-sub="android"><span class="nav-label"><span class="nav-icon">◉</span>اندرويد</span><span class="chevron">⌄</span></button><div class="submenu" id="android"><a href="#android-card">تطبيقات Android</a><a href="#android-card">شروحات Android</a></div>
+<button class="nav-group" data-sub="pc"><span class="nav-label"><span class="nav-icon">▱</span>بي سي</span><span class="chevron">⌄</span></button><div class="submenu" id="pc"><a href="#pc-card">برامج الكمبيوتر</a><a href="#pc-card">شروحات الكمبيوتر</a></div>
+<a class="nav-link" href="https://discord.gg/z-ro" target="_blank" rel="noopener noreferrer"><span class="nav-label"><span class="nav-icon">◉</span>سيرفر الديسكورد</span><span class="chevron">↗</span></a>
+<div class="drawer-note">Z3RO — Official Hub<br>© 2026 All Rights Reserved</div>
+</aside>
+<main class="wrap" id="home">
+<section class="hero"><div class="eyebrow">WELCOME TO</div><h1>Z3<span>RO</span></h1><p>مرحباً بك في Z3RO — منصتك للتطبيقات والشروحات والأدوات المفيدة في مكان واحد.</p><a class="btn" href="#platforms">استكشف الآن</a></section>
+<section id="platforms"><h2 class="section-title">اختر منصتك</h2><div class="cards">
+<article class="card" id="ios-card"><div class="symbol">▣</div><h3>تطبيقات iOS</h3><p>تطبيقات وشروحات لأجهزة iPhone و iPad.</p><a class="small-btn" href="#ios-card">انقر للدخول</a></article>
+<article class="card" id="android-card"><div class="symbol">◉</div><h3>تطبيقات Android</h3><p>تطبيقات وأدوات وشروحات لأجهزة Android.</p><a class="small-btn" href="#android-card">انقر للدخول</a></article>
+<article class="card" id="pc-card"><div class="symbol">▱</div><h3>برامج PC</h3><p>برامج وأدوات وشروحات للكمبيوتر.</p><a class="small-btn" href="#pc-card">انقر للدخول</a></article>
+<article class="card" id="discord-card"><div class="symbol">◉</div><h3>سيرفر Discord</h3><p>انضم إلى مجتمع Z3RO على ديسكورد.</p><a class="small-btn" href="https://discord.gg/z-ro" target="_blank" rel="noopener noreferrer">انضم للسيرفر</a></article>
+</div></section></main>
+<footer>جميع الحقوق محفوظة © 2026 <b>Z3RO</b></footer>
+<script>
+const openBtn=document.getElementById('openMenu'),drawer=document.getElementById('drawer');
+function openMenu(){document.body.classList.add('menu-open')}
+function closeMenu(){document.body.classList.remove('menu-open')}
+openBtn.addEventListener('click',openMenu);document.getElementById('closeMenu').addEventListener('click',closeMenu);document.getElementById('shade').addEventListener('click',closeMenu);
+document.querySelectorAll('.nav-group').forEach(b=>b.addEventListener('click',()=>{const s=document.getElementById(b.dataset.sub);s.classList.toggle('open');b.querySelector('.chevron').textContent=s.classList.contains('open')?'⌃':'⌄'}));
+drawer.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+</script></body></html>
