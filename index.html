@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -191,7 +190,7 @@ header{height:90px}
 <button class="close" id="closeMenu">×</button>
 </div>
 <a class="nav" href="index.html">الرئيسية</a>
-<a class="nav" href="pc.html">تطبيقات iOS</a>
+<a class="nav" href="pc.html?v=2">تطبيقات iOS</a>
 <a class="nav" href="https://discord.gg/u6gRgGWwt" target="_blank" rel="noopener noreferrer">سيرفر Discord ↗</a>
 <div class="rights">جميع الحقوق محفوظة © ZBN HUB</div>
 </aside>
@@ -209,7 +208,7 @@ style="width:90%;max-width:500px;border-radius:15px;">
 <div class="ico">▣</div>
 <h2>تطبيقات iOS</h2>
 <p>هاك روبلوكس + قراند 5 و6 + روبلوكس القديمة</p>
-<a class="go" href="pc.html">انقر للدخول</a>
+<a class="go" href="pc.html?v=2">انقر للدخول</a>
 <div class="rights">جميع الحقوق محفوظة © ZBN HUB</div>
 </article>
 </section>
@@ -230,7 +229,7 @@ document.getElementById('closeMenu').addEventListener('click',closeMenu);
 shade.addEventListener('click',closeMenu);
 document.querySelectorAll('.nav').forEach(a=>{
 a.addEventListener('click',()=>{
-if(a.getAttribute('href').endsWith('.html'))closeMenu();
+if(a.getAttribute('href').includes('.html'))closeMenu();
 });
 });
 </script>
