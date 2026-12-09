@@ -1,46 +1,298 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Z3RO Downloads</title>
-  <style>
-    * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
-      background: #fff;
-      font-family: Arial, sans-serif;
-    }
-    main {
-      width: min(100%, 620px);
-      display: grid;
-      gap: 18px;
-    }
-    .download {
-      display: block;
-      width: 100%;
-      padding: 22px 16px;
-      border-radius: 28px;
-      background: #e9233b;
-      color: #fff;
-      text-align: center;
-      text-decoration: none;
-      font-size: 21px;
-      font-weight: 700;
-      box-shadow: 0 9px 20px rgba(233, 35, 59, .18);
-    }
-    .download:active { background: #c91630; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff">
+<title>Z3RO - iOS</title>
+
+<style>
+:root{
+--red:#e3263d;
+--red-dark:#bd1830;
+--line:#f1dadd;
+}
+*{box-sizing:border-box}
+body{
+margin:0;
+background:#fff;
+color:#202020;
+font-family:Arial,Tahoma,sans-serif;
+}
+header{
+height:96px;
+background:#fff;
+display:flex;
+align-items:center;
+justify-content:center;
+position:sticky;
+top:0;
+z-index:10;
+border-bottom:1px solid #eee;
+}
+.logo{
+font-size:38px;
+font-weight:900;
+color:#171717;
+text-decoration:none;
+}
+.logo span,.drawer-head span{color:var(--red)}
+.menu-btn{
+position:absolute;
+right:24px;
+top:50%;
+transform:translateY(-50%);
+border:0;
+background:transparent;
+color:var(--red);
+font-size:30px;
+cursor:pointer;
+}
+.drawer{
+position:fixed;
+top:0;
+right:-300px;
+width:280px;
+height:100%;
+background:#fff;
+z-index:30;
+padding:22px 18px;
+box-shadow:-8px 0 28px #0002;
+transition:right .25s;
+}
+.drawer.open{right:0}
+.shade{
+position:fixed;
+inset:0;
+background:#0006;
+z-index:20;
+display:none;
+}
+.shade.show{display:block}
+.drawer-head{
+display:flex;
+align-items:center;
+justify-content:space-between;
+margin-bottom:22px;
+}
+.drawer-head b{font-size:25px}
+.close{
+border:0;
+background:#fff0f2;
+color:var(--red);
+font-size:25px;
+width:40px;
+height:40px;
+border-radius:9px;
+cursor:pointer;
+}
+.nav{
+display:block;
+padding:14px;
+margin:9px 0;
+border:1px solid #eee;
+border-radius:12px;
+text-decoration:none;
+color:#222;
+font-weight:bold;
+}
+.nav:hover{border-color:var(--red);color:var(--red)}
+main{
+width:min(760px,calc(100% - 36px));
+margin:35px auto 45px;
+}
+.item{
+border:1px solid var(--line);
+border-radius:28px;
+padding:28px 20px 30px;
+text-align:center;
+background:#fff;
+box-shadow:0 6px 24px #00000008;
+}
+.preview{
+width:min(470px,100%);
+height:190px;
+margin:0 auto 25px;
+border:2px dashed #f3b7bf;
+border-radius:24px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:var(--red);
+background:#fff8f9;
+font-size:19px;
+font-weight:bold;
+}
+.item h1{
+font-size:28px;
+margin:0 0 15px;
+}
+.description{
+font-size:17px;
+line-height:1.9;
+color:#666;
+margin:0 0 25px;
+}
+.features-title{
+color:var(--red);
+font-size:23px;
+margin:25px 0;
+}
+.features{
+max-width:430px;
+margin:0 auto 25px;
+text-align:right;
+}
+.features div{
+padding:17px 10px;
+border-bottom:1px solid #f3dddd;
+font-size:17px;
+color:#555;
+}
+.features div:before{
+content:"✦";
+color:var(--red);
+margin-left:12px;
+}
+.status{
+display:inline-block;
+border:1px solid #bce7cc;
+border-radius:25px;
+padding:10px 30px;
+color:#16834a;
+font-size:18px;
+font-weight:bold;
+margin:10px 0 20px;
+}
+.download{
+display:block;
+width:100%;
+margin:15px auto 0;
+padding:19px 15px;
+border-radius:22px;
+text-decoration:none;
+background:var(--red);
+color:#fff;
+font-size:19px;
+font-weight:bold;
+box-shadow:0 8px 18px #e3263d22;
+}
+.download:hover{background:var(--red-dark)}
+.rights{
+font-size:12px;
+color:#aaa;
+margin-top:25px;
+}
+footer{
+text-align:center;
+border-top:1px solid #eee;
+padding:22px;
+color:#888;
+font-size:12px;
+}
+footer strong{color:var(--red)}
+@media(max-width:480px){
+.logo{font-size:34px}
+.item{padding:24px 17px}
+.preview{height:165px}
+}
+</style>
 </head>
+
 <body>
-  <main>
-    <a class="download" href="https://ipalinks.ru/dl/WOpq98Gvmg" target="_blank" rel="noopener noreferrer">⬇ Delta Roblox</a>
-    <a class="download" href="#" target="_blank" rel="noopener noreferrer">⬇ Roblox VNG</a>
-  </main>
+
+<header>
+<button class="menu-btn" id="openMenu">☰</button>
+<a class="logo" href="index.html">Z3<span>RO</span></a>
+</header>
+
+<div class="shade" id="shade"></div>
+
+<aside class="drawer" id="drawer">
+<div class="drawer-head">
+<b>Z3<span>RO</span></b>
+<button class="close" id="closeMenu">×</button>
+</div>
+
+<a class="nav" href="index.html">الرئيسية</a>
+<a class="nav" href="ios.html">تطبيقات iOS</a>
+<a class="nav" href="android.html">تطبيقات Android</a>
+<a class="nav" href="pc.html">برامج PC</a>
+<a class="nav" href="https://discord.gg/z-ro" target="_blank">سيرفر Discord ↗</a>
+
+<div class="rights">جميع الحقوق محفوظة © Z3RO</div>
+</aside>
+
+<main>
+<article class="item">
+
+<div class="preview">
+ضع صورة التطبيق هنا
+</div>
+
+<h1>Delta Roblox</h1>
+
+<p class="description">
+تطبيق Delta Roblox لأجهزة iOS.
+</p>
+
+<h2 class="features-title">مميزات التطبيق</h2>
+
+<div class="features">
+<div>واجهة سهلة الاستخدام</div>
+<div>تصميم بسيط وسريع</div>
+<div>دعم أجهزة iOS</div>
+</div>
+
+<div class="status">✓ يعمل</div>
+
+<a class="download"
+href="https://ipalinks.ru/dl/WOpq98Gvmg"
+target="_blank"
+rel="noopener noreferrer">
+⬇ Delta Roblox
+</a>
+
+<a class="download"
+href="https://ipalinks.ru/dl/F3150E"
+target="_blank"
+rel="noopener noreferrer">
+⬇ Roblox VNG
+</a>
+
+<div class="rights">جميع الحقوق محفوظة © Z3RO</div>
+
+</article>
+</main>
+
+<footer>
+جميع الحقوق محفوظة © <strong>Z3RO</strong>
+</footer>
+
+<script>
+const drawer=document.getElementById('drawer');
+const shade=document.getElementById('shade');
+
+function openMenu(){
+drawer.classList.add('open');
+shade.classList.add('show');
+}
+function closeMenu(){
+drawer.classList.remove('open');
+shade.classList.remove('show');
+}
+
+document.getElementById('openMenu').addEventListener('click',openMenu);
+document.getElementById('closeMenu').addEventListener('click',closeMenu);
+shade.addEventListener('click',closeMenu);
+
+document.querySelectorAll('.nav').forEach(a=>{
+a.addEventListener('click',()=>{
+if(a.getAttribute('href').endsWith('.html'))closeMenu();
+});
+});
+</script>
+
 </body>
 </html>
