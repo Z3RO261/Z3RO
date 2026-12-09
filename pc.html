@@ -3,45 +3,238 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#111118">
 <title>iOS | ZBN HUB</title>
 <style>
-:root{--red:#e9233b;--red2:#c91630;--line:#f2cbd1;--soft:#fff7f8;--ink:#202020;--muted:#666}
+:root{
+--purple:#9B5CFF;
+--purple-light:#B78AFF;
+--bg:#111118;
+--card:#1A1A24;
+--line:#302640;
+--text:#fff;
+--muted:#B8B5C2;
+}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:var(--ink);font-family:Arial,Tahoma,sans-serif}
-header{height:98px;background:#fff;border-bottom:1px solid #eee;display:flex;align-items:center;justify-content:center;position:sticky;top:0;z-index:8}
-.logo{font-size:38px;font-weight:900;color:#171717;text-decoration:none;letter-spacing:1px}
-.logo span{color:var(--red)}
-.menu-btn{position:absolute;right:22px;top:50%;transform:translateY(-50%);border:0;background:transparent;color:var(--red);font-size:31px;cursor:pointer}
-.drawer{position:fixed;top:0;right:-300px;width:280px;height:100%;background:#fff;z-index:30;padding:22px 18px;box-shadow:-8px 0 25px #0002;transition:right .25s}
+body{
+margin:0;
+background:var(--bg);
+color:var(--text);
+font-family:Arial,Tahoma,sans-serif;
+}
+header{
+height:98px;
+background:#15151E;
+border-bottom:1px solid var(--line);
+display:flex;
+align-items:center;
+justify-content:center;
+position:sticky;
+top:0;
+z-index:8;
+}
+.logo{
+font-size:38px;
+font-weight:900;
+color:#fff;
+text-decoration:none;
+letter-spacing:1px;
+}
+.logo span{color:var(--purple)}
+.menu-btn{
+position:absolute;
+right:22px;
+top:50%;
+transform:translateY(-50%);
+border:0;
+background:transparent;
+color:var(--purple);
+font-size:31px;
+cursor:pointer;
+}
+.drawer{
+position:fixed;
+top:0;
+right:-300px;
+width:280px;
+height:100%;
+background:#181821;
+z-index:30;
+padding:22px 18px;
+box-shadow:-8px 0 25px #0008;
+transition:right .25s;
+}
 .drawer.open{right:0}
-.shade{position:fixed;inset:0;background:#0006;z-index:20;display:none}
+.shade{
+position:fixed;
+inset:0;
+background:#0009;
+z-index:20;
+display:none;
+}
 .shade.show{display:block}
 .drawer h2{margin:8px 0 24px}
-.drawer a{display:block;text-decoration:none;color:#222;padding:14px;margin:9px 0;border:1px solid #eee;border-radius:12px;font-weight:bold}
-.drawer a:hover{border-color:var(--red);color:var(--red)}
-.close{float:left;border:0;background:#fff0f2;color:var(--red);font-size:25px;border-radius:9px;padding:4px 13px;cursor:pointer}
-.intro{text-align:center;padding:27px 16px 12px}
-.intro h1{font-size:clamp(25px,5vw,34px);margin:0 0 12px}
-.intro h1 span{color:var(--red)}
-.intro p{font-size:18px;color:#666;line-height:1.8;margin:0}
-.cards{width:min(760px,calc(100% - 34px));margin:20px auto 48px;display:grid;gap:30px}
-.card{border:1px solid var(--line);border-radius:32px;background:#fff;padding:34px 24px 30px;text-align:center;box-shadow:0 8px 28px #e9233b0c}
-.product-image{width:min(100%,430px);height:205px;margin:0 auto 28px;border:2px dashed #efb9c1;border-radius:27px;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--red);font-size:21px;font-weight:bold}
-.card h2{font-size:29px;margin:0 0 14px}
-.desc{font-size:18px;color:#666;line-height:1.8;margin:0 auto 22px;max-width:590px}
-.features-title{font-size:27px;color:var(--red);margin:22px 0 18px}
-.features{list-style:none;padding:0;margin:0 auto 24px;max-width:390px;text-align:right}
-.features li{padding:13px 8px;border-bottom:1px solid #f3e2e4;font-size:18px;color:#444}
-.features li:before{content:"✦";color:var(--red);margin-left:12px}
-.status{display:inline-block;border:2px solid #f1c2c9;color:var(--red);border-radius:35px;padding:10px 34px;font-size:20px;font-weight:bold;margin:10px auto}
-.status.working{border-color:#b8e6ca;color:#16884b}
-.download{display:block;text-decoration:none;background:var(--red);color:white;border-radius:28px;padding:22px 12px;margin:17px auto 0;max-width:650px;font-size:21px;font-weight:bold;box-shadow:0 9px 20px #e9233b22}
-.download:hover{background:var(--red2)}
-.rights{font-size:13px;color:#aaa;margin-top:28px}
-footer{text-align:center;border-top:1px solid #eee;padding:28px 12px;color:#999}
-footer strong{color:var(--red)}
-.back{display:inline-block;text-decoration:none;color:var(--red);border:2px solid var(--red);border-radius:30px;padding:12px 26px;margin:5px}
+.drawer h2 span{color:var(--purple)}
+.drawer a{
+display:block;
+text-decoration:none;
+color:#fff;
+padding:14px;
+margin:9px 0;
+border:1px solid #353044;
+border-radius:12px;
+font-weight:bold;
+}
+.drawer a:hover{
+border-color:var(--purple);
+color:var(--purple-light);
+background:#241B32;
+}
+.close{
+float:left;
+border:0;
+background:#30213F;
+color:var(--purple-light);
+font-size:25px;
+border-radius:9px;
+padding:4px 13px;
+cursor:pointer;
+}
+.intro{
+text-align:center;
+padding:27px 16px 12px;
+}
+.intro h1{
+font-size:clamp(25px,5vw,34px);
+margin:0 0 12px;
+}
+.intro h1 span{color:var(--purple-light)}
+.intro p{
+font-size:18px;
+color:var(--muted);
+line-height:1.8;
+margin:0;
+}
+.cards{
+width:min(760px,calc(100% - 34px));
+margin:20px auto 48px;
+display:grid;
+gap:30px;
+}
+.card{
+border:1px solid var(--line);
+border-radius:32px;
+background:var(--card);
+padding:34px 24px 30px;
+text-align:center;
+box-shadow:0 8px 28px #0004;
+}
+.product-image{
+width:min(100%,430px);
+height:205px;
+margin:0 auto 28px;
+border:2px dashed #67439A;
+border-radius:27px;
+background:#211A2D;
+display:flex;
+align-items:center;
+justify-content:center;
+color:var(--purple-light);
+font-size:21px;
+font-weight:bold;
+}
+.card h2{
+font-size:29px;
+margin:0 0 14px;
+}
+.desc{
+font-size:18px;
+color:var(--muted);
+line-height:1.8;
+margin:0 auto 22px;
+max-width:590px;
+}
+.features-title{
+font-size:27px;
+color:var(--purple-light);
+margin:22px 0 18px;
+}
+.features{
+list-style:none;
+padding:0;
+margin:0 auto 24px;
+max-width:390px;
+text-align:right;
+}
+.features li{
+padding:13px 8px;
+border-bottom:1px solid #393044;
+font-size:18px;
+color:#ddd8e8;
+}
+.features li:before{
+content:"✦";
+color:var(--purple);
+margin-left:12px;
+}
+.status{
+display:inline-block;
+border:2px solid #67439A;
+color:var(--purple-light);
+border-radius:35px;
+padding:10px 34px;
+font-size:20px;
+font-weight:bold;
+margin:10px auto;
+}
+.status.working{
+border-color:#397B59;
+color:#6EE7A0;
+}
+.download{
+display:block;
+text-decoration:none;
+background:var(--purple);
+color:white;
+border-radius:28px;
+padding:22px 12px;
+margin:17px auto 0;
+max-width:650px;
+font-size:21px;
+font-weight:bold;
+box-shadow:0 9px 20px #9B5CFF33;
+transition:.2s;
+}
+.download:hover{
+background:#8140E8;
+box-shadow:0 0 24px #9B5CFF77;
+}
+.rights{
+font-size:13px;
+color:#858191;
+margin-top:28px;
+}
+footer{
+text-align:center;
+border-top:1px solid var(--line);
+padding:28px 12px;
+color:#999;
+}
+footer strong{color:var(--purple-light)}
+.back{
+display:inline-block;
+text-decoration:none;
+color:var(--purple-light);
+border:2px solid var(--purple);
+border-radius:30px;
+padding:12px 26px;
+margin:5px;
+}
+.back:hover{
+background:var(--purple);
+color:white;
+}
 @media(max-width:480px){
 header{height:88px}
 .logo{font-size:34px}
@@ -54,24 +247,19 @@ header{height:88px}
 </style>
 </head>
 <body>
-
 <header>
 <button class="menu-btn" id="openMenu">☰</button>
 <a class="logo" href="index.html">ZBN <span>HUB</span></a>
 </header>
-
 <div class="shade" id="shade"></div>
 <aside class="drawer" id="drawer">
 <button class="close" id="closeMenu">×</button>
-<h2>ZBN <span style="color:#e9233b">HUB</span></h2>
+<h2>ZBN <span>HUB</span></h2>
 <a href="index.html">الرئيسية</a>
-<a href="ios.html">تطبيقات iOS</a>
-<a href="android.html">تطبيقات Android</a>
-<a href="pc.html">برامج PC</a>
-<a href="https://discord.gg/z-ro" target="_blank" rel="noopener noreferrer">سيرفر Discord</a>
+<a href="pc.html">تطبيقات iOS</a>
+<a href="https://discord.gg/u6gRgGWwt" target="_blank" rel="noopener noreferrer">سيرفر Discord</a>
 <p class="rights">جميع الحقوق محفوظة © ZBN HUB</p>
 </aside>
-
 <script>
 const drawer=document.getElementById('drawer');
 const shade=document.getElementById('shade');
@@ -86,14 +274,11 @@ shade.classList.remove('show');
 document.getElementById('closeMenu').onclick=closeMenu;
 shade.onclick=closeMenu;
 </script>
-
 <section class="intro">
 <h1>مرحباً بك في قسم <span>iOS</span></h1>
 <p>تطبيقات وأدوات iOS</p>
 </section>
-
 <main class="cards">
-
 <article class="card">
 <div class="product-image">ضع صورة التطبيق هنا</div>
 <h2>Roblox Delta</h2>
@@ -105,10 +290,13 @@ shade.onclick=closeMenu;
 <li>الميزة الثالثة</li>
 </ul>
 <div class="status working">✓ يعمل</div>
-<a class="download" href="#" target="_blank" rel="noopener noreferrer">⬇ تحميل Roblox Delta</a>
+<a class="download"
+href="https://ipalinks.ru/wh/lpe8T6m"
+target="_blank" rel="noopener noreferrer">
+⬇ تحميل Roblox Delta
+</a>
 <div class="rights">جميع الحقوق محفوظة © ZBN HUB</div>
 </article>
-
 <article class="card">
 <div class="product-image">ضع صورة التطبيق هنا</div>
 <h2>Roblox VNG</h2>
@@ -120,10 +308,13 @@ shade.onclick=closeMenu;
 <li>الميزة الثالثة</li>
 </ul>
 <div class="status working">✓ يعمل</div>
-<a class="download" href="#" target="_blank" rel="noopener noreferrer">⬇ تحميل Roblox VNG</a>
+<a class="download"
+href="https://ipalinks.ru/dl/F3150E"
+target="_blank" rel="noopener noreferrer">
+⬇ تحميل Roblox VNG
+</a>
 <div class="rights">جميع الحقوق محفوظة © ZBN HUB</div>
 </article>
-
 <article class="card">
 <div class="product-image">ضع صورة التطبيق هنا</div>
 <h2>التطبيق الثالث</h2>
@@ -135,16 +326,15 @@ shade.onclick=closeMenu;
 <li>الميزة الثالثة</li>
 </ul>
 <div class="status working">✓ يعمل</div>
-<a class="download" href="#" target="_blank" rel="noopener noreferrer">⬇ رابط التحميل</a>
+<a class="download" href="#" target="_blank" rel="noopener noreferrer">
+⬇ رابط التحميل
+</a>
 <div class="rights">جميع الحقوق محفوظة © ZBN HUB</div>
 </article>
-
 </main>
-
 <footer>
 <a class="back" href="index.html">العودة للرئيسية</a>
 <p>جميع الحقوق محفوظة © <strong>ZBN HUB</strong></p>
 </footer>
-
 </body>
 </html>
