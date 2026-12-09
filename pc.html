@@ -60,23 +60,9 @@ h2 {
   font-weight: bold;
   margin-bottom: 12px;
 }
-.status {
-  display: inline-block;
-  padding: 6px 12px;
-  border-radius: 20px;
-  font-size: 13px;
-  font-weight: bold;
-  margin-bottom: 14px;
-}
-.working {
-  color: var(--green);
-  background: #123522;
-  border: 1px solid var(--green);
-}
-.not-working {
-  color: var(--red);
-  background: #401b20;
-  border: 1px solid var(--red);
+.status-dot {
+  font-size: 19px;
+  margin-right: 5px;
 }
 .download {
   display: block;
@@ -128,15 +114,17 @@ nav a {
   <div class="card">
     <h2>Roblox</h2>
     <div class="game-section">
-      <div class="game-title">Roblox Delta</div>
-      <div class="status working">● يعمل</div>
+      <div class="game-title">
+        Roblox Delta <span class="status-dot" style="color:#22c55e">●</span>
+      </div>
       <a class="download" href="https://ipalinks.ru/wh/lpe8T6m" target="_blank">
         تحميل Delta
       </a>
     </div>
     <div class="game-section">
-      <div class="game-title">Roblox VNG</div>
-      <div class="status not-working">● لا يعمل</div>
+      <div class="game-title">
+        Roblox VNG <span class="status-dot" style="color:#ef4444">●</span>
+      </div>
       <a class="download disabled" href="javascript:void(0)">
         غير متاح حالياً
       </a>
